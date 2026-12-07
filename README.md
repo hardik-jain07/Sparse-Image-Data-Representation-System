@@ -104,3 +104,7 @@ Row Col Val
 
 - sparse_image_final.c: the complete source code (about 130 lines)
 - README.md: this file
+
+## AUTHOR
+------
+Hardik Kumar Jain
